@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOODIES - متجر الهوديز</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">HOODIES</div>
+            <ul class="nav-links">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#products">المنتجات</a></li>
+                <li><a href="#about">من نحن</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+            <div class="nav-icons">
+                <i class="fas fa-search"></i>
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-shopping-cart"></i>
+                <i class="fas fa-moon" id="darkModeToggle"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1>مجموعة الهوديز الحصرية</h1>
+        <p>راحة لا مثيل لها مع أناقة عصرية</p>
+        <button class="hero-btn">تسوق الآن</button>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="products">
+        <h2 class="section-title">أحدث المنتجات</h2>
+        <div class="products-grid">
+            <!-- Product Card 1 -->
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img src="Assets/1.jpg" alt="هودي أسود" class="product-image">
+                    <div class="product-overlay">
+                        <button class="overlay-btn"><i class="fas fa-shopping-cart"></i></button>
+                        <button class="overlay-btn"><i class="fas fa-heart"></i></button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">هودي No Days off بني</h3>
+                    <p class="product-price">
+                        <span class="old-price">1200 LE</span>
+                        <span class="new-price">850 LE</span>
+                    </p>
+                    <div class="product-buttons">
+                        <button class="product-btn">
+                            <span>أضف إلى السلة</span>
+                            <i class="fas fa-shopping-cart"></i>
+                        </button>
+                        <button class="product-btn favorite-btn">
+                            <span>أضف إلى المفضلة</span>
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 2 -->
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img src="Assets/2.jpg" alt="هودي رمادي" class="product-image">
+                    <div class="product-overlay">
+                        <button class="overlay-btn"><i class="fas fa-shopping-cart"></i></button>
+                        <button class="overlay-btn"><i class="fas fa-heart"></i></button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">هودي عصري بيج</h3>
+                    <p class="product-price">
+                        <span class="new-price">780 LE</span>
+                    </p>
+                    <div class="product-buttons">
+                        <button class="product-btn">
+                            <span>أضف إلى السلة</span>
+                            <i class="fas fa-shopping-cart"></i>
+                        </button>
+                        <button class="product-btn favorite-btn">
+                            <span>أضف إلى المفضلة</span>
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 3 -->
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img src="Assets/3.jpg" alt="هودي أبيض" class="product-image">
+                    <div class="product-overlay">
+                        <button class="overlay-btn"><i class="fas fa-shopping-cart"></i></button>
+                        <button class="overlay-btn"><i class="fas fa-heart"></i></button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">هودي بريميوم رمادي</h3>
+                    <p class="product-price">
+                        <span class="old-price">1500 LE</span>
+                        <span class="new-price">900 LE</span>
+                    </p>
+                    <div class="product-buttons">
+                        <button class="product-btn">
+                            <span>أضف إلى السلة</span>
+                            <i class="fas fa-shopping-cart"></i>
+                        </button>
+                        <button class="product-btn favorite-btn">
+                            <span>أضف إلى المفضلة</span>
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 4 -->
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img src="Assets/4.jpg" alt="هودي بني" class="product-image">
+                    <div class="product-overlay">
+                        <button class="overlay-btn"><i class="fas fa-shopping-cart"></i></button>
+                        <button class="overlay-btn"><i class="fas fa-heart"></i></button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">هودي لوس انجلوس بني </h3>
+                    <p class="product-price">
+                        <span class="new-price">820 LE</span>
+                    </p>
+                    <div class="product-buttons">
+                        <button class="product-btn">
+                            <span>أضف إلى السلة</span>
+                            <i class="fas fa-shopping-cart"></i>
+                        </button>
+                        <button class="product-btn favorite-btn">
+                            <span>أضف إلى المفضلة</span>
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 5 -->
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img src="Assets/5.jpg" alt="هودي أزرق" class="product-image">
+                    <div class="product-overlay">
+                        <button class="overlay-btn"><i class="fas fa-shopping-cart"></i></button>
+                        <button class="overlay-btn"><i class="fas fa-heart"></i></button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">هودي بوستن اسود</h3>
+                    <p class="product-price">
+                        <span class="old-price">950 LE</span>
+                        <span class="new-price">750 LE</span>
+                    </p>
+                    <div class="product-buttons">
+                        <button class="product-btn">
+                            <span>أضف إلى السلة</span>
+                            <i class="fas fa-shopping-cart"></i>
+                        </button>
+                        <button class="product-btn favorite-btn">
+                            <span>أضف إلى المفضلة</span>
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+
+                        <!-- Product Card 6 -->
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img src="Assets/6.jpg" alt="هودي أخضر" class="product-image">
+                    <div class="product-overlay">
+                        <button class="overlay-btn"><i class="fas fa-shopping-cart"></i></button>
+                        <button class="overlay-btn"><i class="fas fa-heart"></i></button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">هودي نيويورك أخضر</h3>
+                    <p class="product-price">
+                        <span class="new-price">800 LE</span>
+                    </p>
+                    <div class="product-buttons">
+                        <button class="product-btn">
+                            <span>أضف إلى السلة</span>
+                            <i class="fas fa-shopping-cart"></i>
+                        </button>
+                        <button class="product-btn favorite-btn">
+                            <span>أضف إلى المفضلة</span>
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+
+                        <!-- Product Card 7 -->
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img src="Assets/7.jpg" alt="هودي أخضر" class="product-image">
+                    <div class="product-overlay">
+                        <button class="overlay-btn"><i class="fas fa-shopping-cart"></i></button>
+                        <button class="overlay-btn"><i class="fas fa-heart"></i></button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">هودي كاجوال أخضر</h3>
+                    <p class="product-price">
+                        <span class="new-price">800 LE</span>
+                    </p>
+                    <div class="product-buttons">
+                        <button class="product-btn">
+                            <span>أضف إلى السلة</span>
+                            <i class="fas fa-shopping-cart"></i>
+                        </button>
+                        <button class="product-btn favorite-btn">
+                            <span>أضف إلى المفضلة</span>
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 8 -->
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img src="Assets/8.jpg" alt="هودي ابيض" class="product-image">
+                    <div class="product-overlay">
+                        <button class="overlay-btn"><i class="fas fa-shopping-cart"></i></button>
+                        <button class="overlay-btn"><i class="fas fa-heart"></i></button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">هودي كاجوال ابيض</h3>
+                    <p class="product-price">
+                        <span class="old-price">950 LE</span>
+                        <span class="new-price">750 LE</span> 
+                                       </p>
+                    <div class="product-buttons">
+                        <button class="product-btn">
+                            <span>أضف إلى السلة</span>
+                            <i class="fas fa-shopping-cart"></i>
+                        </button>
+                        <button class="product-btn favorite-btn">
+                            <span>أضف إلى المفضلة</span>
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>عن المتجر</h3>
+                <p>متجرك الأول للهوديز العصرية والمريحة بأعلى جودة وأفضل الأسعار</p>
+                <div class="social-icons">
+                    <i class="fab fa-facebook"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-tiktok"></i>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>روابط سريعة</h3>
+                <ul>
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#products">المنتجات</a></li>
+                    <li><a href="#about">من نحن</a></li>
+                    <li><a href="#contact">تواصل معنا</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>خدمة العملاء</h3>
+                <ul>
+                    <li><a href="#">سياسة الإرجاع</a></li>
+                    <li><a href="#">الشحن والتوصيل</a></li>
+                    <li><a href="#">الأسئلة الشائعة</a></li>
+                    <li><a href="#">طرق الدفع</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>تواصل معنا</h3>
+                <ul>
+                    <li><i class="fas fa-phone"></i> 01234567890</li>
+                    <li><i class="fas fa-envelope"></i> info@hoodies.com</li>
+                    <li><i class="fas fa-map-marker-alt"></i> القاهرة، مصر</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 HOODIES. جميع الحقوق محفوظة</p>
+        </div>
+    </footer>
+
+    <script>
+        const darkModeToggle = document.getElementById('darkModeToggle');
+        const body = document.body;
+
+        // Check if dark mode was previously enabled
+        if (localStorage.getItem('darkMode') === 'enabled') {
+            body.classList.add('dark-mode');
+            darkModeToggle.classList.remove('fa-moon');
+            darkModeToggle.classList.add('fa-sun');
+        }
+
+        darkModeToggle.addEventListener('click', () => {
+            body.classList.toggle('dark-mode');
+            
+            // Toggle icon
+            if (body.classList.contains('dark-mode')) {
+                darkModeToggle.classList.remove('fa-moon');
+                darkModeToggle.classList.add('fa-sun');
+                localStorage.setItem('darkMode', 'enabled');
+            } else {
+                darkModeToggle.classList.remove('fa-sun');
+                darkModeToggle.classList.add('fa-moon');
+                localStorage.setItem('darkMode', 'disabled');
+            }
+        });
+    </script>
+</body>
+</html>
